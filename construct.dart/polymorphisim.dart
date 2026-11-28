@@ -20,5 +20,5 @@ class rec extends shapes {
 
 void main() {
   square s1 = square();
-  s1.area(6, 6);
+  s1.area(6, 6); 
 }
