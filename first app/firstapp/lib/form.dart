@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 
 void main() {
@@ -381,7 +381,7 @@ class _RegistrationPageState extends State<RegistrationPage> {
 
                   _sectionTitle('Academic Information'),
                   DropdownButtonFormField<String>(
-                    value: _course,
+                    initialValue: _course,
                     isExpanded: true,
                     decoration: const InputDecoration(
                       labelText: 'Course / Program',
@@ -396,7 +396,7 @@ class _RegistrationPageState extends State<RegistrationPage> {
                   ),
                   const SizedBox(height: 16),
                   DropdownButtonFormField<String>(
-                    value: _semester,
+                    initialValue: _semester,
                     isExpanded: true,
                     decoration: const InputDecoration(
                       labelText: 'Semester',
